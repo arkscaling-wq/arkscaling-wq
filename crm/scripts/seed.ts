@@ -93,8 +93,8 @@ await say(L[4], 95, "in", "Do you have parking? Also can I move my appointment t
 await say(L[4], 94.6, "out", "Yes, free parking right behind the building. For later in the day I have 3:30 PM or 5:00 PM. Which is better?", "web");
 await say(L[4], 90, "in", "5 is perfect thank you", "web");
 await say(L[4], 89.7, "out", "You're moved to 5:00 PM. See you then!", "web");
-await say(L[7], 220, "in", "Hello, I'd like a quote for laser hair removal and to know how many sessions are usual. Thanks, Yara", "email", "contact", "received", "Laser hair removal quote");
-await say(L[7], 219, "out", "Hi Yara,\n\nThanks for writing. Laser hair removal is $250 per session for a small to medium area. The number of sessions varies from person to person, so we confirm that at a free consultation.\n\nI have openings on Wednesday at 10:00 AM and Thursday at 2:30 PM. Would either work?\n\nMaya\nHarbor Glow Med Spa", "email", "ai", "sent", "Re: Laser hair removal quote");
+await say(L[7], 220, "in", "Hello, I'd like a quote for laser hair removal and to know how many sessions are usual. Thanks, Tessa", "email", "contact", "received", "Laser hair removal quote");
+await say(L[7], 219, "out", "Hi Tessa,\n\nThanks for writing. Laser hair removal is $250 per session for a small to medium area. The number of sessions varies from person to person, so we confirm that at a free consultation.\n\nI have openings on Wednesday at 10:00 AM and Thursday at 2:30 PM. Would either work?\n\nMaya\nHarbor Glow Med Spa", "email", "ai", "sent", "Re: Laser hair removal quote");
 await say(L[0], 1500, "in", "Transcript summary: Called to ask about HydraFacial prices and the new client offer. Asked for a text with times.", "voice");
 
 const camp = (await one<{ id: number }>(`insert into campaigns(business_id,name,channel,segment,message,status,sent_at) values ($1,'Autumn hello','sms','{"kind":"lapsed","days":120}','Hi {{first_name}}, it''s {{assistant}} at {{business}}. It''s been a while! Want me to find you a time this month?','sent',now()-interval '20 days') returning id`, [B]))!;
